@@ -63,7 +63,7 @@ def _insert(
     current = root
     accumulated_path = root_path.rstrip("/")
 
-    for i, segment in enumerate(segments):
+    for segment in segments:
         accumulated_path = f"{accumulated_path}/{segment}"
         if segment not in current.children:
             # Create intermediate node; assign .parameter if one exists here
