@@ -152,7 +152,7 @@ types-s3transfer==0.19.3
     # via boto3-stubs
 typing-extensions==4.16.0
     # via mypy
-urllib3==2.8.0
+urllib3==2.8.1
     # via
     #   botocore
     #   requests
