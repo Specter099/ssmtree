@@ -116,7 +116,7 @@ pytest==9.2.0
     #   pytest-cov
 pytest-cov==7.1.0
     # via ssmtree (pyproject.toml)
-python-dateutil==2.9.0.post0
+python-dateutil==4.0.0
     # via botocore
 pytokens==0.4.1
     # via black
