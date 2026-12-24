@@ -33,7 +33,7 @@ click==8.5.1
     #   black
 coverage==7.17.5
     # via pytest-cov
-cryptography==50.0.2
+cryptography==51.0.1
     # via moto
 cyclonedx-python-lib==11.13.0
     # via pip-audit
