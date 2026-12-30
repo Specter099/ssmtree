@@ -6,13 +6,13 @@ black==26.12.0
     # via ssmtree (pyproject.toml)
 boolean-py==5.0
     # via license-expression
-boto3==1.45.5
+boto3==1.45.8
     # via
     #   ssmtree (pyproject.toml)
     #   moto
-boto3-stubs==1.45.5
+boto3-stubs==1.45.8
     # via ssmtree (pyproject.toml)
-botocore==1.45.5
+botocore==1.45.8
     # via
     #   boto3
     #   moto
@@ -31,7 +31,7 @@ click==8.5.1
     # via
     #   ssmtree (pyproject.toml)
     #   black
-coverage==7.18.0
+coverage==7.18.1
     # via pytest-cov
 cryptography==51.0.1
     # via moto
@@ -104,7 +104,7 @@ py-serializable==2.2.0
     # via cyclonedx-python-lib
 pycparser==3.12
     # via cffi
-pygments==2.21.0
+pygments==2.21.1
     # via
     #   pytest
     #   rich
@@ -138,7 +138,7 @@ rich==15.0.0
     #   pip-audit
 ruff==0.17.8
     # via ssmtree (pyproject.toml)
-s3transfer==0.19.4
+s3transfer==0.19.5
     # via boto3
 six==1.17.0
     # via python-dateutil
