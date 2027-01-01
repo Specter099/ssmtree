@@ -9,7 +9,7 @@ from ssmtree.differ import diff_namespaces
 from ssmtree.models import Parameter
 
 
-def _param(path: str, value: str = "v", prefix: str = "/prod") -> Parameter:
+def _param(path: str, value: str = "v") -> Parameter:
     segments = [s for s in path.split("/") if s]
     return Parameter(
         path=path,
